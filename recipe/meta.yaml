@@ -1,5 +1,5 @@
 {% set name = "pcdsdevices" %}
-{% set version = "11.3.0" %}
+{% set version = "11.4.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/p/pcdsdevices/pcdsdevices-{{ version }}.tar.gz
-  sha256: 23a0908fbc39220bf3afd3ab2aec7f9b88645d37ffc14e6b3939deb4ad4336b5
+  sha256: 0ec589d9be82f1ea88da3f5b82bb1e28d48df1d648e1acad135e5521b1a91d28
 
 build:
   noarch: python
